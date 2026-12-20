@@ -4,45 +4,49 @@
     "url": "https://flawpin.com/",
     "icon": "https://icons.duckduckgo.com/ip3/flawpin.com.ico",
     "slug": "site",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.67%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "99.67%",
     "time": 330,
     "timeDay": 353,
     "timeWeek": 330,
     "timeMonth": 330,
     "timeYear": 330,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 10
+    }
   },
   {
     "name": "App sign-in",
     "url": "https://flawpin.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/flawpin.com.ico",
     "slug": "app-sign-in",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.83%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.83%",
     "time": 317,
     "timeDay": 425,
     "timeWeek": 317,
     "timeMonth": 317,
     "timeYear": 317,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 5
+    }
   },
   {
     "name": "API",
     "url": "https://flawpin.com/api/public/v1/openapi.json",
     "icon": "https://icons.duckduckgo.com/ip3/flawpin.com.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -51,7 +55,9 @@
     "timeWeek": 210,
     "timeMonth": 210,
     "timeYear": 210,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 0
+    }
   },
   {
     "name": "Widget CDN",
