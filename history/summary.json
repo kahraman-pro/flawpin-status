@@ -4,12 +4,12 @@
     "url": "https://flawpin.com/",
     "icon": "https://icons.duckduckgo.com/ip3/flawpin.com.ico",
     "slug": "site",
-    "status": "up",
-    "uptime": "89.95%",
-    "uptimeDay": "93.93%",
-    "uptimeWeek": "89.95%",
-    "uptimeMonth": "89.95%",
-    "uptimeYear": "89.95%",
+    "status": "down",
+    "uptime": "91.29%",
+    "uptimeDay": "93.24%",
+    "uptimeWeek": "91.29%",
+    "uptimeMonth": "91.29%",
+    "uptimeYear": "91.29%",
     "time": 268,
     "timeDay": 252,
     "timeWeek": 268,
@@ -18,7 +18,7 @@
     "dailyMinutesDown": {
       "2026-12-20": 372,
       "2026-12-21": 117,
-      "2026-12-22": 87
+      "2026-12-22": 97
     }
   },
   {
@@ -26,12 +26,12 @@
     "url": "https://flawpin.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/flawpin.com.ico",
     "slug": "app-sign-in",
-    "status": "up",
-    "uptime": "90.20%",
-    "uptimeDay": "94.26%",
-    "uptimeWeek": "90.20%",
-    "uptimeMonth": "90.20%",
-    "uptimeYear": "90.20%",
+    "status": "down",
+    "uptime": "91.58%",
+    "uptimeDay": "93.92%",
+    "uptimeWeek": "91.58%",
+    "uptimeMonth": "91.58%",
+    "uptimeYear": "91.58%",
     "time": 868,
     "timeDay": 276,
     "timeWeek": 868,
@@ -40,7 +40,7 @@
     "dailyMinutesDown": {
       "2026-12-20": 366,
       "2026-12-21": 113,
-      "2026-12-22": 83
+      "2026-12-22": 88
     }
   },
   {
@@ -48,12 +48,12 @@
     "url": "https://flawpin.com/api/public/v1/openapi.json",
     "icon": "https://icons.duckduckgo.com/ip3/flawpin.com.ico",
     "slug": "api",
-    "status": "up",
-    "uptime": "90.46%",
+    "status": "down",
+    "uptime": "91.87%",
     "uptimeDay": "94.60%",
-    "uptimeWeek": "90.46%",
-    "uptimeMonth": "90.46%",
-    "uptimeYear": "90.46%",
+    "uptimeWeek": "91.87%",
+    "uptimeMonth": "91.87%",
+    "uptimeYear": "91.87%",
     "time": 196,
     "timeDay": 181,
     "timeWeek": 196,
